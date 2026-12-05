@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven | Order Online</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a class="logo" href="index.html">Brew<span>Haven.</span></a>
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="services.html">Services</a>
+            <a href="image.html">Gallery</a>
+            <a href="order.html" class="active">Order</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a href="#order-section" class="nav-cta">Order Now</a>
+    </div>
+</header>
+<main>
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Fresh Coffee, Just For You</span>
+        <h1>Order Online</h1>
+        <p>Choose your favourites and let us prepare something special.</p>
+    </div>
+</section>
+<section class="section" id="order-section">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Our Coffee Selection</span>
+            <h2>Choose Your Favourite</h2>
+            <p>Select your drinks and add them to your shopping cart.</p>
+        </div>
+        <div class="order-layout">
+            <!-- PRODUCTS -->
+            <div class="order-products">
+                <article class="card order-card">
+                    <img src="image/cappicuno.jpeg" alt="Espresso">
+                    <div class="card-body">
+                        <h3>Signature Espresso</h3>
+                        <p class="muted">Rich and bold coffee.</p>
+                        <span class="price">₦2,500</span>
+                        <button class="btn add-to-cart"
+                            data-name="Signature Espresso"
+                            data-price="2500">
+                            Add To Cart
+                        </button>
+                    </div>
+                </article>
+                <article class="card order-card">
+                    <img src="image/velvert.jpeg" alt="Cappuccino">
+                    <div class="card-body">
+                        <h3>Velvet Cappuccino</h3>
+                        <p class="muted">Creamy milk and espresso.</p>
+                        <span class="price">₦3,500</span>
+                        <button class="btn add-to-cart"
+                            data-name="Velvet Cappuccino"
+                            data-price="3500">
+                            Add To Cart
+                        </button>
+                    </div>
+                </article>
+                <article class="card order-card">
+                    <img src="image/ice latte.jpeg" alt="Iced Latte">
+                    <div class="card-body">
+                        <h3>Classic Iced Latte</h3>
+                        <p class="muted">Chilled and refreshing.</p>
+                        <span class="price">₦4,000</span>
+                        <button class="btn add-to-cart"
+                            data-name="Classic Iced Latte"
+                            data-price="4000">
+                            Add To Cart
+                        </button>
+                    </div>
+                </article>
+                <article class="card order-card">
+                    <img src="image/americano.jpeg" alt="Americano">
+                    <div class="card-body">
+                        <h3>Classic Americano</h3>
+                        <p class="muted">Smooth espresso with hot water.</p>
+                        <span class="price">₦3,000</span>
+                        <button class="btn add-to-cart"
+                            data-name="Classic Americano"
+                            data-price="3000">
+                            Add To Cart
+                        </button>
+                    </div>
+                </article>
+                <article class="card order-card">
+                    <img src="image/coffe cup.jpeg" alt="Coffee">
+                    <div class="card-body">
+                        <h3>Premium Coffee</h3>
+                        <p class="muted">Freshly brewed coffee.</p>
+                        <span class="price">₦3,200</span>
+                        <button class="btn add-to-cart"
+                            data-name="Premium Coffee"
+                            data-price="3200">
+                            Add To Cart
+                        </button>
+                    </div>
+                </article>
+                <article class="card order-card">
+                    <img src="image/coffe and pestries.jpeg" alt="Coffee and pastry">
+                    <div class="card-body">
+                        <h3>Pastry & Coffee</h3>
+                        <p class="muted">Coffee with a delicious pastry.</p>
+                        <span class="price">₦5,500</span>
+                        <button class="btn add-to-cart"
+                            data-name="Pastry & Coffee"
+                            data-price="5500">
+                            Add To Cart
+                        </button>
+                    </div>
+                </article>
+            </div>
+            <!-- SHOPPING CART -->
+            <aside class="cart-box">
+                <h2>Your Cart</h2>
+                <p class="muted">Review your selected items.</p>
+                <div id="cart-items">
+                    <p class="empty-cart">Your cart is currently empty.</p>
+                </div>
+                <div class="cart-total">
+                    <span>Total Amount:</span>
+                    <strong id="cart-total">₦0</strong>
+                </div>
+                <button class="btn checkout-btn" id="checkout-button">
+                    Proceed To Checkout
+                </button>
+            </aside>
+        </div>
+        <!-- CUSTOMER DETAILS -->
+        <div class="checkout-form" id="checkout-form">
+            <div class="section-head">
+                <span class="eyebrow">Almost There</span>
+                <h2>Delivery Information</h2>
+                <p>Enter your details to place your order.</p>
+            </div>
+            <form id="orderForm">
+                <form id="orderForm">
+
+    <input
+        type="text"
+        id="customerName"
+        placeholder="Your Full Name"
+        required
+    >
+
+    <input
+        type="email"
+        id="customerEmail"
+        placeholder="Your Email Address"
+        required
+    >
+
+    <input
+        type="tel"
+        id="customerPhone"
+        placeholder="Your Phone Number"
+        required
+    >
+
+    <textarea
+        id="deliveryAddress"
+        placeholder="Your Delivery Address"
+        required
+    ></textarea>
+
+    <button type="submit">
+        Place Order
+    </button>
+
+</form>
+            </form>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a class="logo" href="index.html">Brew<span>Haven.</span></a>
+                <p>Thoughtfully brewed coffee, warm moments and good company.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <div class="footer-links">
+                    <a href="about.html">About</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="services.html">Services</a>
+                    <a href="gallery.html">Gallery</a>
+                    
+                </div>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Lagos, Nigeria</p>
+                <p>hello@brewhaven.example</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Brew Haven Coffee. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
